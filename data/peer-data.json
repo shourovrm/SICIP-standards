@@ -16864,17 +16864,6 @@
     {
       "org": "BTMA",
       "org_slug": "BTMA",
-      "course_name": "Production Process in Wet Processing",
-      "sheet": "Wet Processing",
-      "sector": "Textile",
-      "trainees": 25,
-      "approved": "23 Aug 2026",
-      "approved_source": "filename",
-      "cs_pdf": "competency-standards/BTMA/260823 CS_PPWP_Draft.pdf"
-    },
-    {
-      "org": "BTMA",
-      "org_slug": "BTMA",
       "course_name": "Production Process in Woven Fabric Manufacturing",
       "sheet": "Fabric Manufacturing",
       "sector": "Textile",
